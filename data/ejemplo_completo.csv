@@ -1,0 +1,11 @@
+id,nombre,ubicacion,descripcion,tipo,coordenadas,informacionAdicional
+entrada,Entrada Principal,biblioteca.jpg,Entrada principal del campus universitario con acceso peatonal y vehicular.,edificio,"yaw:0,pitch:0",Horario: 24 horas, Seguridad: Sí
+biblioteca,Biblioteca Central,biblioteca.jpg,Biblioteca principal con más de 50,000 volúmenes y salas de estudio modernas.,edificio,"yaw:45,pitch:0",Horario: Lunes a Viernes 8:00-22:00, Sábados 9:00-18:00
+patio,Patio Central,biblioteca.jpg,Patio central del campus donde los estudiantes se reúnen y socializan.,jardin,"yaw:90,pitch:0",Área: 500m², Bancas: 20, Sombras: Sí
+cafeteria,Cafetería Estudiantil,biblioteca.jpg,Cafetería principal donde los estudiantes pueden comer y socializar.,edificio,"yaw:135,pitch:0",Horario: Lunes a Viernes 7:00-20:00, Menú del día: $8.50
+auditorio,Auditorio Principal,biblioteca.jpg,Auditorio principal para eventos, conferencias y presentaciones.,edificio,"yaw:180,pitch:0",Capacidad: 500 personas, Equipo: Audio y video
+arbol1,Árbol de Ceiba,biblioteca.jpg,Majestuoso árbol de Ceiba con más de 100 años de antigüedad.,arbol,"yaw:225,pitch:-10",Especie: Ceiba pentandra, Altura: 25m, Diámetro: 2.5m
+arbol2,Árbol de Mango,biblioteca.jpg,Árbol de mango que proporciona sombra y frutos en temporada.,arbol,"yaw:270,pitch:-5",Especie: Mangifera indica, Altura: 15m, Frutos: Mayo-Julio
+paloma,Paloma Común,biblioteca.jpg,Paloma común que habita en el campus. Especie adaptada al entorno urbano.,ave,"yaw:315,pitch:15",Especie: Columba livia, Hábitat: Urbano, Dieta: Granos
+gaviota,Gaviota,biblioteca.jpg,Gaviota que visita el campus ocasionalmente.,ave,"yaw:45,pitch:20",Especie: Larus sp., Hábitat: Costero, Visita: Ocasional
+mariposa,Mariposa Monarca,biblioteca.jpg,Mariposa monarca que visita las flores del jardín.,ave,"yaw:90,pitch:25",Especie: Danaus plexippus, Migración: Sí, Época: Primavera

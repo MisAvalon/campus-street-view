@@ -1,0 +1,50 @@
+INSTRUCCIONES PARA AGREGAR IMÁGENES PANORÁMICAS:
+
+1. FORMATO REQUERIDO:
+   - Extensión: .jpg, .png, .jpeg
+   - Proyección: Equirectangular (360° horizontal, 180° vertical)
+   - Resolución: Mínimo 2048x1024, recomendado 4096x2048
+
+2. NOMBRES SUGERIDOS:
+   - biblioteca.jpg
+   - patio.jpg
+   - entrada.jpg
+   - cafeteria.jpg
+   - jardin.jpg
+   - auditorio.jpg
+
+3. CÓMO OBTENER IMÁGENES 360°:
+   
+   OPCIÓN A: Cámara 360°
+   - Ricoh Theta, GoPro MAX, Insta360
+   - Tomar foto en modo panorámico
+   - Exportar como equirectangular
+   
+   OPCIÓN B: Smartphone
+   - App: Google Street View
+   - App: 360 Panorama
+   - App: Panorama 360
+   
+   OPCIÓN C: Software
+   - PTGui, Hugin, Adobe Photoshop
+   - Unir múltiples fotos
+
+4. EJEMPLO DE ESTRUCTURA:
+   biblioteca.jpg     # Vista de la biblioteca
+   patio.jpg         # Vista del patio central  
+   entrada.jpg       # Vista de la entrada
+   cafeteria.jpg     # Vista de la cafetería
+
+5. NOTAS IMPORTANTES:
+   - El horizonte debe estar centrado
+   - Evitar distorsiones en los polos
+   - Buena iluminación y enfoque
+   - Tamaño de archivo: máximo 10MB por imagen
+
+6. PARA PRUEBAS:
+   Puedes usar imágenes de ejemplo de:
+   - https://pannellum.org/images/
+   - https://www.marzipano.net/media/
+   - O crear una imagen simple de prueba
+
+¡Una vez que agregues las imágenes, la aplicación funcionará completamente!

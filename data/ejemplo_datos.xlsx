@@ -1,0 +1,24 @@
+# Archivo de ejemplo Excel (.xlsx)
+# Este archivo debe ser creado manualmente en Excel o Google Sheets
+
+# Estructura de columnas requerida:
+# A: id
+# B: nombre  
+# C: ubicacion
+# D: descripcion
+# E: tipo
+# F: coordenadas
+# G: informacionAdicional
+
+# Ejemplo de datos:
+# id | nombre | ubicacion | descripcion | tipo | coordenadas | informacionAdicional
+# biblioteca | Biblioteca Central | biblioteca.jpg | Biblioteca principal del campus... | edificio | yaw:45,pitch:0 | Horario: 8:00-22:00
+# ceiba | Árbol de Ceiba | biblioteca.jpg | Majestuoso árbol de Ceiba... | arbol | yaw:180,pitch:-10 | Especie: Ceiba pentandra
+# cafeteria | Cafetería Estudiantil | biblioteca.jpg | Cafetería principal... | edificio | yaw:270,pitch:0 | Horario: 7:00-20:00
+
+# Instrucciones:
+# 1. Abre Excel o Google Sheets
+# 2. Copia la estructura de columnas de arriba
+# 3. Agrega tus datos del campus
+# 4. Guarda como .xlsx
+# 5. Carga en la aplicación usando el botón "Cargar datos"
